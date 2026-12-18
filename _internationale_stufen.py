@@ -23,11 +23,11 @@ INT_JOURNEY: dict[str, list[dict]] = {
         {"key": "check", "label": "CHECK", "question": "Business is running — what's weak?", "nr": "INT-03-A", "price": 790},
     ],
     "ru": [
-        {"key": "start", "label": "START", "question": "Бесплатно: подходит ли Beraterium?", "nr": "INT-00", "price": 0},
-        {"key": "orient", "label": "ОРИЕНТАЦИЯ", "question": "Сначала хочу понять рынок Германии", "nr": "INT-01-E", "price": 150},
-        {"key": "plan", "label": "ПЛАН", "question": "Нет конкретной идеи — нужна поддержка с нуля", "nr": "INT-01-P0", "price": 2390},
-        {"key": "launch", "label": "LAUNCH", "question": "Идея есть — нужна реализация", "nr": "INT-01-P1", "price": 4490},
-        {"key": "check", "label": "CHECK", "question": "Бизнес работает — где слабые места?", "nr": "INT-03-A", "price": 790},
+        {"key": "start", "label": "СТАРТ", "question": "Бесплатная консультация: подходит ли вам Beraterium?", "nr": "INT-00", "price": 0},
+        {"key": "orient", "label": "ОРИЕНТАЦИЯ", "question": "Для начала я хочу разобраться в немецком рынке", "nr": "INT-01-E", "price": 150},
+        {"key": "plan", "label": "ПЛАНИРОВАНИЕ", "question": "Нет конкретной идеи - придумываем все с нуля", "nr": "INT-01-P0", "price": 2390},
+        {"key": "launch", "label": "ЗАПУСК", "question": "Идея уже есть, но мне нужна помощь в запуске", "nr": "INT-01-P1", "price": 4490},
+        {"key": "check", "label": "ПРОВЕРКА", "question": "Бизнес уже есть, выясняем его слабые стороны.", "nr": "INT-03-A", "price": 790},
     ],
 }
 

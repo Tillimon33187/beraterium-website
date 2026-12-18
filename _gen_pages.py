@@ -2096,8 +2096,8 @@ _INT_PRICING: dict[str, dict] = {
 
 def _international_offer_main(cfg: dict, *, locale: str, pre: str) -> str:
     offer = _INT_PRICING[cfg["nr"]]
-    team_title = {"de": "Ihr deutsch-russisches Beratungsteam", "ru": "Ваша команда", "en": "Your German-Russian advisory team"}[locale]
-    cta_btn = {"de": "Erstgespräch buchen", "ru": "Записаться", "en": "Book intro call"}[locale]
+    team_title = {"de": "Ihr deutsch-russisches Beratungsteam", "ru": "Ваша немецко-русская консалтинговая команда", "en": "Your German-Russian advisory team"}[locale]
+    cta_btn = {"de": "Erstgespräch buchen", "ru": "Забронировать онлайн консультацию", "en": "Book intro call"}[locale]
     legal = {"de": LEGAL_NOTICE_DE, "ru": LEGAL_NOTICE_RU, "en": LEGAL_NOTICE_EN}[locale]
     contact_href = f"{pre}{'kontakt' if locale != 'en' else 'contact'}/"
     nr = cfg["nr"]
@@ -2171,9 +2171,9 @@ def _international_stage_main(
         return m.get(loc, m.get("de", ""))
 
     contact_href = f"{pre}{'kontakt' if locale != 'en' else 'contact'}/"
-    cta_btn = {"de": "Erstgespräch buchen", "ru": "Записаться", "en": "Book intro call"}[locale]
+    cta_btn = {"de": "Erstgespräch buchen", "ru": "Забронировать онлайн консультацию", "en": "Book intro call"}[locale]
     legal = {"de": LEGAL_NOTICE_DE, "ru": LEGAL_NOTICE_RU, "en": LEGAL_NOTICE_EN}[locale]
-    team_title = {"de": "Ihr deutsch-russisches Beratungsteam", "ru": "Ваша команда", "en": "Your German-Russian advisory team"}[locale]
+    team_title = {"de": "Ihr deutsch-russisches Beratungsteam", "ru": "Ваша немецко-русская консалтинговая команда", "en": "Your German-Russian advisory team"}[locale]
     index_href = {
         "de": f"{pre}internationale-angebote/",
         "en": f"{pre}international-services/",
@@ -2338,7 +2338,7 @@ def gen_international_index(*, locale: str = "de") -> None:
         f'<li class="brt-card brt-hover-lift"><h3 class="brt-h3">{t}</h3><p class="brt-body">{b}</p></li>'
         for t, b in index_cfg["why_cards"]
     )
-    cta_btn = {"de": "Erstgespräch buchen", "ru": "Записаться", "en": "Book intro call"}[locale]
+    cta_btn = {"de": "Erstgespräch buchen", "ru": "Забронировать онлайн консультацию", "en": "Book intro call"}[locale]
     contact_href = f"{pre}{'kontakt' if locale != 'en' else 'contact'}/"
     slider_i18n = {
         "de": ("Internationale Angebote", "Vorheriges Angebot", "Nächstes Angebot"),
