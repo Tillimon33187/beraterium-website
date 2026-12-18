@@ -566,7 +566,7 @@ def international_journey_section(*, locale: str, pre: str, contact_href: str) -
     cta = {"de": "Kostenlose Erstberatung", "en": "Free intro call", "ru": "Первая консультация бесплатна"}[locale]
     items = []
     for i, step in enumerate(steps, 1):
-        price = "бесплатно" if locale == "ru" and step["price"] == 0 else format_eur(step["price"])
+        price = {"de": "kostenlos", "en": "free", "ru": "бесплатно"}[locale] if step["price"] == 0 else format_eur(step["price"])
         items.append(
             f'<li class="brt-int-journey__step brt-fade-up" style="--int-step:{i}">'
             f'<span class="brt-int-journey__num" aria-hidden="true">{i}</span>'

@@ -8,13 +8,13 @@ from __future__ import annotations
 INT_OFFER_NRS = ("INT-01", "INT-02", "INT-03", "INT-04")
 
 LEGAL_NOTICE_DE = (
-    "Beraterium erbringt unternehmerische Beratung und Koordination — "
-    "keine Rechtsberatung im Sinne des RDG und keine Steuerberatung im Sinne des StBerG. "
+    '<a href="https://beraterium.de">Beraterium</a> erbringt unternehmerische Beratung und Koordination — '
+    "keine Rechtsberatung im Sinne des Rechtsdienstleistungsgesetzes (RDG) und keine Steuerberatung im Sinne des Steuerberatungsgesetzes (StBerG). "
     "Rechtliche und steuerliche Leistungen werden durch unsere Partneranwälte und Steuerberater erbracht."
 )
 LEGAL_NOTICE_EN = (
-    "Beraterium provides business consulting and coordination — "
-    "not legal advice under the RDG or tax advice under the StBerG. "
+    '<a href="https://beraterium.de">Beraterium</a> provides business consulting and coordination — '
+    "not legal advice under the Legal Services Act (Rechtsdienstleistungsgesetz, RDG) or tax advice under the Tax Advisory Act (Steuerberatungsgesetz, StBerG). "
     "Legal and tax services are provided by our partner attorneys and tax advisors."
 )
 LEGAL_NOTICE_RU = (
@@ -28,7 +28,7 @@ INT_INDEX_DE = {
     "h1": "Beratung für russischsprachige Gründer in Deutschland",
     "lead": (
         "Das Beste aus beiden Welten: deutsche Gründungs- und Regulierungsexpertise plus "
-        "russischsprachige Beraterinnen, bei denen Sie sich wie unter Landsleuten fühlen — "
+        "russischsprachige Beraterinnen, bei denen Sie sich verstanden fühlen — "
         "Gründung, Behörden, Kultur, EU-Vorgaben und Risiken. DE · EN · RU."
     ),
     "title": "Internationale Angebote | Beraterium",
@@ -39,23 +39,23 @@ INT_INDEX_DE = {
     "why_h2": "Warum Beraterium für internationale Gründer?",
     "why_intro": (
         "Wir verbinden lokale Expertise und Netzwerk in Deutschland mit dem kulturellen Bezug "
-        "zu Russland — damit Sie fachlich sicher und persönlich verstanden beraten werden."
+        "zum postsowjetischen Raum — damit Sie fachlich sicher und persönlich verstanden beraten werden."
     ),
     "why_cards": [
         (
-            "Russisch Muttersprache — bei Landsleuten",
+            "Russisch als Muttersprache",
             "Veronika Berdnikova und Aleksandra Polosukhina sprechen Russisch als Muttersprache. "
-            "Auf Wunsch beraten wir durchgängig auf Russisch — ohne Übersetzungsverluste und mit dem Gefühl, unter Landsleuten zu sein.",
+            "Auf Wunsch beraten wir vollständig auf Russisch — ohne Verluste in der Übersetzung.",
         ),
         (
             "Deutschland-Expertise",
-            "Till Blania kennt Gründung, Behörden, Gesetze, deutsche Geschäftskultur, EU-Verordnungen "
-            "und typische Risiken aus jahrelanger Praxis — von der Idee bis zur operativen Umsetzung in DE.",
+            "Till Blania ist erfahren in Gründung, Behörden, Gesetzen, deutscher Geschäftskultur, EU-Verordnungen "
+            "und typischen Risiken — aus jahrelanger Praxis, von der Idee bis zur operativen Umsetzung in Deutschland.",
         ),
         (
-            "Beide Welten vereint",
-            "Lokales Netzwerk (Notare, Anwälte, Steuerberater, IHK) plus Verständnis für russische "
-            "Denk- und Kommunikationsweisen — Sie müssen nicht zwischen „deutsch korrekt“ und „zuhause fühlen“ wählen.",
+            "Zwei Kulturen zusammen",
+            "Lokales Netzwerk (Notare, Anwälte, Steuerberater, IHK) plus Verständnis für osteuropäische "
+            "Denk- und Kommunikationsweisen. Sie bekommen deutsche Genauigkeit und das Gefühl, verstanden zu werden.",
         ),
         (
             "Risiko von Anfang an",
@@ -72,17 +72,17 @@ INT_INDEX_DE = {
     "team_intro": (
         "Zwei russischsprachige Muttersprachlerinnen und deutschlanderfahrene Gründungs- und Risikoexpertise "
         "in einem Team: Veronika und Aleksandra für Vertrauen und Verständnis auf Russisch, Till für den Weg "
-        "durch deutsche Behörden, Gesetze und Regeln. So kombinieren wir beide Welten — fachlich und menschlich."
+        "durch deutsche Behörden, Gesetze und Regeln. So verbinden wir beide Kulturen — fachlich und menschlich."
     ),
     "team_slugs": ["veronika-berdnikova", "aleksandra-polosukhina", "till-blania"],
     "team_member_intros": {
         "veronika-berdnikova": (
-            "Russisch Muttersprache — Ihre Ansprechpartnerin für Gründer aus Russland und der GUS. "
+            "Russisch als Muttersprache — Ansprechpartnerin für Gründer aus dem postsowjetischen Raum. "
             "Klar, einfühlsam, ohne Verkaufsdruck."
         ),
         "aleksandra-polosukhina": (
-            "Russisch Muttersprache — internationale Kommunikation, Marketing und Teamkultur. "
-            "Brücke zwischen russischer und deutscher Business-Welt."
+            "Russisch als Muttersprache — internationale Kommunikation, Marketing und Teamkultur. "
+            "Brücke zwischen postsowjetischer und deutscher Business-Kultur."
         ),
         "till-blania": (
             "Gründung in Deutschland, Behörden, Gesetze, EU-Vorgaben und Risikomanagement — "
@@ -94,10 +94,10 @@ INT_INDEX_DE = {
         (
             "Sprechen Sie Russisch?",
             "Ja — Veronika und Aleksandra sind russische Muttersprachlerinnen; Till berät auf Deutsch, Englisch "
-            "und Russisch (B1, weiter in Ausbildung). Auf Wunsch führen wir das gesamte Gespräch auf Russisch.",
+            "und Russisch (B1, weiter in Ausbildung). Sie wählen die Sprache, in der Sie sich wohlfühlen.",
         ),
         ("Ist das Rechtsberatung?", "Nein — unternehmerische Beratung und Koordination mit Partneranwälten."),
-        ("Was kostet der Einstieg?", "Erstberatung 30 Min. kostenlos. Orientierung 150 €. Paket Begleitung bei 0 ab 2.390 € netto."),
+        ("Was kostet der Einstieg?", "Erstberatung 30 Min. kostenlos. Orientierung 150 €. Paket Begleitung bei 0 ab 2.390 € netto. Der Paketpreis wird individuell besprochen."),
         ("BAFA-Förderung?", "Ja, für Business Health Check (INT-03) bis 80 %."),
     ],
     "cta_h2": "Welches Angebot passt zu Ihrer Situation?",
@@ -346,27 +346,27 @@ INT_INDEX_EN = {
         "who make you feel at home — authorities, culture, EU rules, and risks. DE · EN · RU."
     ),
     "title": "International Services | Beraterium",
-    "description": "Consulting for Russian-speaking entrepreneurs: founding, integration, turnaround, EU expansion — from €50 intro call.",
+    "description": "Consulting for Russian-speaking entrepreneurs: founding, integration, turnaround, EU expansion — free intro call.",
     "why_h2": "Why Beraterium for international founders?",
     "why_intro": (
-        "We combine local expertise and networks in Germany with a cultural bridge to Russia — "
+        "We combine local expertise and networks in Germany with a cultural bridge to the post-Soviet space — "
         "so you get sound advice and personal understanding."
     ),
     "why_cards": [
         (
-            "Native Russian — among your own",
+            "Native speakers",
             "Veronika Berdnikova and Aleksandra Polosukhina are native Russian speakers. "
-            "On request, we advise entirely in Russian — no loss in translation, with the feeling of being among your own.",
+            "On request, we advise entirely in Russian, with nothing lost in translation.",
         ),
         (
             "Germany expertise",
-            "Till Blania knows founding, authorities, laws, German business culture, EU regulations, "
-            "and typical risks from years of practice — from idea to operational setup in Germany.",
+            "Till Blania is experienced in founding, authorities, laws, German business culture, EU regulations, "
+            "and typical risks — from years of practice, from idea to operational setup in Germany.",
         ),
         (
-            "Both worlds combined",
-            "Local network (notaries, attorneys, tax advisors, chambers) plus understanding of Russian "
-            "mindsets and communication — you don't have to choose between “correct in German” and “feeling at home”.",
+            "Two cultures combined",
+            "A local network (notaries, attorneys, tax advisors, chambers) plus an understanding of Eastern European "
+            "mindsets and communication. You get German precision and the sense of being understood.",
         ),
         (
             "Risk from day one",
@@ -383,16 +383,16 @@ INT_INDEX_EN = {
     "team_intro": (
         "Two native Russian speakers plus Germany-experienced founding and risk expertise in one team: "
         "Veronika and Aleksandra for trust and understanding in Russian, Till for the path through German "
-        "authorities, laws, and rules. We combine both worlds — professionally and personally."
+        "authorities, laws, and rules. We bring both cultures together — professionally and personally."
     ),
     "team_slugs": ["veronika-berdnikova", "aleksandra-polosukhina", "till-blania"],
     "team_member_intros": {
         "veronika-berdnikova": (
-            "Native Russian — your contact for founders from Russia and the CIS. Clear, empathetic, no sales pressure."
+            "Native Russian speaker — your contact for founders from the post-Soviet space. Clear, empathetic, no sales pressure."
         ),
         "aleksandra-polosukhina": (
-            "Native Russian — international communication, marketing, and team culture. "
-            "Bridge between Russian and German business worlds."
+            "Native Russian speaker — international communication, marketing, and team culture. "
+            "Bridge between post-Soviet and German business cultures."
         ),
         "till-blania": (
             "Founding in Germany, authorities, laws, EU requirements, and risk management — "
@@ -404,17 +404,62 @@ INT_INDEX_EN = {
         (
             "Do you speak Russian?",
             "Yes — Veronika and Aleksandra are native Russian speakers; Till advises in German, English, "
-            "and Russian (B1, improving). On request, we run the entire conversation in Russian.",
+            "and Russian (B1, improving). You choose the language you are comfortable with.",
         ),
         ("Is this legal advice?", "No — business consulting and coordination with partner attorneys."),
-        ("Entry price?", "Intro call 30 min for €50 net. Packages from €1,900."),
+        ("Entry price?", "Intro call, 30 minutes, free. Orientation €150. “Starting from zero” bundle from €2,390 net. The package price is agreed individually."),
     ],
     "cta_h2": "Which offer fits your situation?",
-    "cta_body": "Book the intro call for €50 — 30 minutes, no obligation, DE/EN/RU.",
+    "cta_body": "Book a free intro call — 30 minutes, no obligation, DE/EN/RU.",
 }
 
 _EN_OVERRIDES: dict[str, dict] = {
-    "INT-01": {"h1": "Start a business in Germany — with plan and risk protection", "tag": "FOUNDING · GERMANY", "card_teaser": "Business plan, authorities, network, risk analysis."},
+    "INT-01": {
+        "h1": "Start a business in Germany — with plan and risk protection",
+        "tag": "FOUNDING · GERMANY",
+        "card_teaser": "Business plan, authorities, network, risk analysis.",
+        "lead": (
+            "Registration is only one part of the journey. Whether you have no idea yet or are ready to go — "
+            "we support you step by step, in German, English or Russian. "
+            "Free intro call, then orientation, planning from zero, or straight to launch."
+        ),
+        "description": "Founding support for Russian-speaking entrepreneurs: free intro call, orientation from €150, “Starting from zero” bundle from €2,390 net.",
+        "audience": "Founders with a migration background",
+        "fuer_wen_intro": "This offer fits if:",
+        "fuer_wen": [
+            "You are in Germany or want to come — with or without a concrete idea",
+            "You first want to understand how the market works (orientation)",
+            "You are starting from zero and want to learn how to plan a business (bundle P0)",
+            "Your idea is set and you need launch implementation (bundle P1)",
+        ],
+        "leistungen": [
+            "Free intro call and Germany orientation (1:1)",
+            "Founding planning: market, model, SWOT, PESTEL — you do the work, we guide you",
+            "Launch Roadmap and hands-on support with authorities & banking",
+            "Coordination of notary, attorney and tax advisor from our network",
+            "Funding research and risk analysis",
+        ],
+        "steps": [
+            ("Intro call", "30 min. free: your situation, your goal, the right path — no obligation."),
+            ("Orientation (optional)", "Germany orientation, 1.5 h — market, framework, your questions (€150)."),
+            ("Two paths", "“Starting from zero” (check + planning) — or Launch (roadmap + implementation) if your idea is set."),
+            ("Go-live", "Documented status, risk plan, optionally a follow-up bundle from Business Turnaround (INT-03)."),
+        ],
+        "ergebnis": [
+            "A clear path — orientation, planning from zero, or launch",
+            "Your founding plan in your own words — not copied from us",
+            "Notary, tax advisor and IHK network involved",
+            "Typical blind spots identified before they become expensive",
+        ],
+        "faq": [
+            ("Can I found a business as a foreigner?", "Yes — depending on your residence permit. We clarify this in the free intro call or in the Business Check."),
+            ("What does it cost?", "Orientation €150 · “Starting from zero” from €2,390 · Launch bundle €4,490 · Founding 360° €7,490 net."),
+            ("Single stages or a bundle?", "Two paths: planning from zero (P0) or launch (P1) — the full journey is Founding 360° (P2)."),
+            ("Legal advice?", "No — coordination with partner attorneys and tax advisors."),
+        ],
+        "cta_h2": "Planning to found a business?",
+        "cta_body": "Book the free intro call — 30 min., DE/EN/RU.",
+    },
     "INT-02": {
         "h1": "Living and working in Germany",
         "tag": "INTEGRATION · GERMANY",
@@ -438,6 +483,28 @@ _EN_OVERRIDES: dict[str, dict] = {
             "Russian-native advisors plus Germany experience — understood and guided, not alone",
             "Parallel to founding or after — modular booking, not a language course",
         ],
+        "description": "Coaching: German culture, authorities, pitfalls — from €180/hour, bundle €2,900.",
+        "audience": "Newly arrived founders",
+        "fuer_wen_intro": "Fits if:",
+        "leistungen": [
+            "Business and everyday culture",
+            "Navigating authorities and ELSTER",
+            "Typical cultural pitfalls",
+            "Optional: property search",
+        ],
+        "steps": [
+            ("Clarify your needs", "Modules and timeframe."),
+            ("Sessions", "1-on-1, hands-on."),
+            ("Homework", "Concrete tasks."),
+            ("Review", "Adjustment after each module."),
+        ],
+        "ergebnis": ["Confidence with authorities", "Cultural understanding", "Individual plan"],
+        "faq": [
+            ("Language course?", "No — soft skills and knowledge of how authorities work."),
+            ("Modules individually?", "Yes — from €180/hour, module from €490, bundle €2,900."),
+        ],
+        "cta_h2": "Want to understand Germany?",
+        "cta_body": "Book an intro call — find the right modules.",
     },
     "INT-03": {
         "h1": "Business Health Check",
@@ -463,12 +530,46 @@ _EN_OVERRIDES: dict[str, dict] = {
             "Converting sole proprietorship to GmbH — unsure if it makes sense and what options exist",
             "You want clarity and a step-by-step plan you can execute",
         ],
+        "description": "Find the bottlenecks, prioritise solutions — from €3,500, BAFA-eligible.",
+        "audience": "Running businesses with problems",
+        "fuer_wen_intro": "Fits if:",
+        "leistungen": [
+            "Risk analysis using the Beraterium method",
+            "Bottleneck diagnosis",
+            "Prioritised measures",
+        ],
+        "steps": [
+            ("Kick-off", "90 min. on the current situation."),
+            ("Diagnosis", "Workshops, risk matrix."),
+            ("Strategy", "Top-5 measures."),
+            ("Handover", "Report, optional support."),
+        ],
+        "ergebnis": [
+            "Clarity on where it really hurts — finances, team, processes, authorities",
+            "Prioritised measures instead of busywork",
+            "An implementation roadmap that we can also support you with",
+        ],
+        "faq": [
+            ("BAFA?", "Yes — the full Health Check from €3,500 is eligible for funding."),
+            ("Quick Check vs. full Check?", "Quick Check (€790) = 90-minute diagnosis. Full Check = the Beraterium method with workshops."),
+            ("Individual risks?", "No — only as part of the risk analysis bundle."),
+        ],
+        "cta_h2": "Where does it hurt?",
+        "cta_body": "Request a Health Check.",
     },
     "INT-04": {
         "h1": "Expansion to Germany",
         "tag": "EXPANSION · EU",
         "card_teaser": "Individual expansion project — scope and budget by agreement.",
         "description": "EU market entry: individual expansion project — scope and budget in strategy call.",
+        "audience": "Companies based abroad",
+        "fuer_wen_intro": "This fits if:",
+        "steps": [
+            ("Strategy", "Market, structure, compliance."),
+            ("Setup", "Company, accounts, team."),
+            ("Go-to-market", "Sales, first customers."),
+            ("Retainer", "Ongoing management."),
+        ],
         "lead": (
             "Successful business in Russia — and expansion to Germany? Often it's not the product that "
             "blocks you, but restrictions, compliance, and no local partners. We deliver in Germany: "
